@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Aasman360</string>
+    <string name="app_name_urdu">آسمان 360</string>
+    <string name="app_tagline">Explore Everything Above You.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_satellites">Satellites</string>
+    <string name="nav_flights">Flights</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_ai">AI</string>
+    <string name="onboarding_welcome_title">Welcome to Aasman360</string>
+    <string name="onboarding_welcome_body">Your personal Earth and Space Exploration Control Center. Inspect stars, planets, cataloged satellites, the International Space Station, live aircraft, weather forecasts, and global radar in one unified mission interface.</string>
+    <string name="onboarding_location_title">Observation Coordinates</string>
+    <string name="onboarding_location_body">Your latitude and longitude are required to compute horizon altitudes, satellite pass predictions, local weather, and nearby ADS-B aircraft. Coordinates stay on your device unless needed for a local query.</string>
+    <string name="onboarding_ai_title">Connect Your AI Assistant</string>
+    <string name="get_ai_token">GET AI TOKEN</string>
+    <string name="paste_your_token">Paste Your Token</string>
+    <string name="show_token">Show Token</string>
+    <string name="hide_token">Hide Token</string>
+    <string name="test_token">Test Token</string>
+    <string name="save_token">Save Token</string>
+    <string name="skip_for_now">Skip for Now</string>
+    <string name="ai_connection_successful">AI CONNECTION SUCCESSFUL</string>
+</resources>

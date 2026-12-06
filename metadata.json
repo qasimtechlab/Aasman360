@@ -1,0 +1,6 @@
+{
+  "name": "Aasman360",
+  "description": "Aasman360 (Explore Everything Above You): Personal Earth and Space Exploration Control Center with real-time astronomy, SGP4 satellite and ISS tracking, ADS-B aircraft radar, Open-Meteo weather, RainViewer radar, interactive maps, and user-token AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

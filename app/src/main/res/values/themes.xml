@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Aasman360" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#050A14</item>
+    </style>
+
+    <style name="Theme.Aasman360.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#040E27</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.Aasman360</item>
+    </style>
+</resources>
